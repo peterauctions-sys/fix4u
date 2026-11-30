@@ -323,7 +323,7 @@ def build_iphone16_article(meta: dict, guide: dict, image_map: dict[str, str], c
 <li>Explain FIX4U repair warranty (3 months) and return the device cleaned.</li>
 </ol>
 
-<p><a class="btn btn-primary" href="https://fix4u.co.nz/contact-us-fix4u/book-repair/">Book {htmlmod.escape(model)} screen repair</a> · WhatsApp <a href="https://wa.me/6421885501" target="_blank" rel="noopener">+64 21 885 501</a> · Rosedale, Auckland</p>
+<p><a class="btn btn-primary" href="https://fix4u.co.nz/book-repair/">Book {htmlmod.escape(model)} screen repair</a> · WhatsApp <a href="https://wa.me/6421885501" target="_blank" rel="noopener">+64 21 885 501</a> · Rosedale, Auckland</p>
     </div>
   </div>
 </section>

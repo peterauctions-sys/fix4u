@@ -257,7 +257,7 @@ def article_html(m: Model, cover_url: str, date_label: str) -> str:
 <h2>DIY warning</h2>
 <p>Incorrect heat, prying, or connector force can permanently damage biometrics or the logic board on a {m.title_name}. If you are unsure, stop and book in-store help at FIX4U.</p>
 
-<p><a class="btn btn-primary" href="https://fix4u.co.nz/contact-us-fix4u/book-repair/">Book {m.title_name} screen repair</a> · WhatsApp <a href="https://wa.me/6421885501" target="_blank" rel="noopener">+64 21 885 501</a> · Rosedale, Auckland · Serving North Shore customers with phones commonly sold by NZ carriers including One NZ.</p>
+<p><a class="btn btn-primary" href="https://fix4u.co.nz/book-repair/">Book {m.title_name} screen repair</a> · WhatsApp <a href="https://wa.me/6421885501" target="_blank" rel="noopener">+64 21 885 501</a> · Rosedale, Auckland · Serving North Shore customers with phones commonly sold by NZ carriers including One NZ.</p>
 """
     return f"""<section class="rm-article">
   <div class="wrap-article">
